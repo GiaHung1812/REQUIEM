@@ -80,7 +80,7 @@ C:/raylib/w64devkit/bin/mingw32-make.exe all test
 ## Project Structure
 
 ```text
-MyGame/
+REQUIEM/
 ├── src/                  # C++17 game engine & gameplay modules
 │   ├── main.cpp          # Entry point, window lifecycle, main loop
 │   ├── game.h/.cpp       # Core state machine, combat loop, progression
@@ -107,11 +107,5 @@ MyGame/
 │   ├── textures/         # Seamless 512x512 masonry, ceiling, door & decal textures
 │   ├── audio/ & sfx/     # Ambient tracks & context-matched combat/dungeon SFX
 │   └── fonts/            # Gothic UI font (theme.ttf)
-├── CREDITS.md            # Asset attributions & licenses
 └── Makefile              # Build & unit test targets
 ```
-
----
-
-## Credits & License
-See [CREDITS.md](file:///d:/Raylib%20Game%20C%2B%2B/MyGame/CREDITS.md) for third-party asset attributions (MIT License assets integrated from *Marooned*, *Kingthings Petrock* font, and Raylib 5.5).
